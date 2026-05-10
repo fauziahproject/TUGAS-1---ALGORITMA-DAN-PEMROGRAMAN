@@ -1,0 +1,45 @@
+//PROGRAM MENGHITUNG GAJI KARWAYAN
+
+
+START
+
+Deklarasi:
+nama : string
+golongan : char
+jamKerja : integer
+gajiPokok, tunjangan, lembur, totalGaji : integer
+
+Input nama
+Input golongan
+Input jamKerja
+
+IF golongan = 'A' THEN
+    gajiPokok = 5000000
+    tunjangan = 500000
+ELSE IF golongan = 'B' THEN
+    gajiPokok = 6500000
+    tunjangan = 700000
+ELSE IF golongan = 'C' THEN
+    gajiPokok = 8000000
+    tunjangan = 1000000
+ELSE
+    Tampilkan "Golongan tidak valid"
+    STOP
+END IF
+
+IF jamKerja > 173 THEN
+    lembur = (jamKerja - 173) * 20000
+ELSE
+    lembur = 0
+END IF
+
+totalGaji = gajiPokok + tunjangan + lembur
+
+Tampilkan nama
+Tampilkan golongan
+Tampilkan gajiPokok
+Tampilkan tunjangan
+Tampilkan lembur
+Tampilkan totalGaji
+
+END
